@@ -2,8 +2,8 @@
 
 # Rationenplaner
 
-A static website that helps pig farmers to put together and optimise recipes with good nutritional values for pig feed,
-and to calculate supplementary feed.
+A static web-app that helps farmers to put together and optimise feed formulas for pig feed, and to calculate
+supplementary feed.
 
 # Installation
 
