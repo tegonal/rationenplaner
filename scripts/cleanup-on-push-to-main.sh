@@ -20,8 +20,7 @@ sourceOnce "$scriptsDir/run-shfmt.sh"
 
 function cleanupOnPushToMain() {
 	customRunShfmt || die "was not able to format shell scripts"
-	logInfo "Formatting UX documentation"
-	(cd docs/ux && yarn install && yarn prettier)
+	(logInfo "Formatting UX documentation" && cd docs/ux && yarn install && yarn prettier)
 	logSuccess "Cleanup on push to main completed"
 }
 
